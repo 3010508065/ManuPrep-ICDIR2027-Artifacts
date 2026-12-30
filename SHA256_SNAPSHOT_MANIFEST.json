@@ -1,0 +1,94 @@
+{
+  "manifest_version": "1.0",
+  "paper": "ManuPrep: An LLM-Based Submission Assistant for Evolving Manuscripts (ICDIR 2027)",
+  "retrieval_date": "2026-09-14",
+  "totals": {
+    "curated_venues": 4,
+    "official_html_snapshots": 7,
+    "scope_items": 8,
+    "policy_requirements": 13,
+    "total_verified_items": 21
+  },
+  "venue_profiles": [
+    {
+      "venue_id": "acl-2026-main",
+      "venue_name": "ACL 2026 Main Conference",
+      "profile_path": "venue_profiles/acl2026.json",
+      "file_sha256": "04f00c4319d4b5d5e467168f160a7ce2bafd5f0ddf0f8967d74911634ba580d6",
+      "canonical_context_sha256": "c7a1f87198bd99ef79d1dee43ddc8a154d26a74c7d3a62cdd696aae8195129f1",
+      "scope_item_count": 2,
+      "requirement_count": 4
+    },
+    {
+      "venue_id": "icml-2026-main",
+      "venue_name": "ICML 2026 Main Conference",
+      "profile_path": "venue_profiles/icml2026.json",
+      "file_sha256": "112cdce2594503455765b2ef4dfc26e63bf7c4ffa6e54d8d827edfe2af7883e7",
+      "canonical_context_sha256": "9aa161a19bf2d54e0a86f7c00c20c49714fc43fe2cedc32f4ff0f544aed85934",
+      "scope_item_count": 2,
+      "requirement_count": 4
+    },
+    {
+      "venue_id": "frontiers-artificial-intelligence",
+      "venue_name": "Frontiers in Artificial Intelligence",
+      "profile_path": "venue_profiles/frontiers_ai.json",
+      "file_sha256": "4f3832e396820c4b8f44ae0b3b27891ab2f66a75d2c345b6c3cf60988698002b",
+      "canonical_context_sha256": "7ce3a0f9ca9357707cfe8e9d1e120fd7600c1020f5dce533b5fcbb7ab00a63e0",
+      "scope_item_count": 2,
+      "requirement_count": 3
+    },
+    {
+      "venue_id": "frontiers-plant-science",
+      "venue_name": "Frontiers in Plant Science",
+      "profile_path": "venue_profiles/frontiers_plant_science.json",
+      "file_sha256": "97631e3317eb7c5a3a38e751c1b0650fb268248fe87ee8f77070ec3a15aa9b59",
+      "canonical_context_sha256": "12340dae3decb314d438a79f17951e4b41ce65a57dfd8df95adb504aeaae39e6",
+      "scope_item_count": 2,
+      "requirement_count": 2
+    }
+  ],
+  "official_html_snapshots": [
+    {
+      "label": "ACL 2026 Main Conference Call for Papers",
+      "source_url": "https://2026.aclweb.org/calls/main_conference_papers/",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "e3634b5dd0830edb2df53f69554a0819fa700887f5c10f1b743cab272da0836d"
+    },
+    {
+      "label": "ACL Rolling Review Call for Papers",
+      "source_url": "https://aclrollingreview.org/cfp",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "e2c0e0d43a7dd68c49e4f9580205b614b002d468ad30e37c83bff547c84677bf"
+    },
+    {
+      "label": "ICML 2026 Call for Papers",
+      "source_url": "https://icml.cc/Conferences/2026/CallForPapers",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "3a771ba0805a527358fd156d368a49dc623d723bb1fea8f30341de74f5ae2141"
+    },
+    {
+      "label": "ICML 2026 Author Instructions",
+      "source_url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "4a13f526c8d1548eed45e8314d4e8c6f6ef39910970148c8413e98fb94c17397"
+    },
+    {
+      "label": "Frontiers in Artificial Intelligence Scope",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/about",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "8039529e3c183a6d4c3b5ef4410577bf5973c8e67f85c266327c3388d2f7a4a1"
+    },
+    {
+      "label": "Frontiers Author Guidelines (via Frontiers in AI)",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/for-authors/author-guidelines",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "2d8d0ab56b9e3ac668ddd7160a952e704298b7bd173f867dbe4c2d45dd03f0b4"
+    },
+    {
+      "label": "Frontiers in Plant Science Scope",
+      "source_url": "https://www.frontiersin.org/journals/plant-science/about",
+      "retrieved_at": "2026-09-14",
+      "snapshot_sha256": "6806c6e364dcc52cfed69e41ff729cb0dfc9e683c276ed9aaf213150a26c8744"
+    }
+  ]
+}
