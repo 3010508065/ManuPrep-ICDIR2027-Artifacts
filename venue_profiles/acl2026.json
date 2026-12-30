@@ -1,0 +1,65 @@
+{
+  "schema_version": "target-context-v1",
+  "venue_id": "acl-2026-main",
+  "venue_name": "ACL 2026 Main Conference",
+  "scope_items": [
+    {
+      "id": "acl-scope-cl-nlp",
+      "text": "ACL 2026 invites substantial, original, and unpublished research in all aspects of computational linguistics and natural language processing.",
+      "source_url": "https://2026.aclweb.org/calls/main_conference_papers/",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e3634b5dd0830edb2df53f69554a0819fa700887f5c10f1b743cab272da0836d",
+      "author_confirmed": false
+    },
+    {
+      "id": "acl-scope-topics",
+      "text": "Relevant areas include AI and LLM agents, human-AI interaction, language models, machine learning for NLP, natural language generation, and resources and evaluation.",
+      "source_url": "https://2026.aclweb.org/calls/main_conference_papers/",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e3634b5dd0830edb2df53f69554a0819fa700887f5c10f1b743cab272da0836d",
+      "author_confirmed": false
+    }
+  ],
+  "manuscript_types": [
+    "Long Paper",
+    "Short Paper"
+  ],
+  "requirements": [
+    {
+      "id": "acl-req-long-page-limit",
+      "category": "format",
+      "text": "A long paper may contain up to eight pages of content, followed by the required limitations section and references outside that content limit.",
+      "source_url": "https://aclrollingreview.org/cfp",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e2c0e0d43a7dd68c49e4f9580205b614b002d468ad30e37c83bff547c84677bf",
+      "author_confirmed": false
+    },
+    {
+      "id": "acl-req-limitations",
+      "category": "content",
+      "text": "Both long and short papers must include a dedicated section titled Limitations before the references.",
+      "source_url": "https://aclrollingreview.org/cfp",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e2c0e0d43a7dd68c49e4f9580205b614b002d468ad30e37c83bff547c84677bf",
+      "author_confirmed": false
+    },
+    {
+      "id": "acl-req-anonymity",
+      "category": "anonymity",
+      "text": "The review manuscript must not include author names or affiliations, and supplementary materials must also be anonymized.",
+      "source_url": "https://aclrollingreview.org/cfp",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e2c0e0d43a7dd68c49e4f9580205b614b002d468ad30e37c83bff547c84677bf",
+      "author_confirmed": false
+    },
+    {
+      "id": "acl-req-style",
+      "category": "format",
+      "text": "Submissions must use the official ACL style template and must not modify the style files.",
+      "source_url": "https://aclrollingreview.org/cfp",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "e2c0e0d43a7dd68c49e4f9580205b614b002d468ad30e37c83bff547c84677bf",
+      "author_confirmed": false
+    }
+  ]
+}
