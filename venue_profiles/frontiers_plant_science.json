@@ -1,0 +1,49 @@
+{
+  "schema_version": "target-context-v1",
+  "venue_id": "frontiers-plant-science",
+  "venue_name": "Frontiers in Plant Science",
+  "scope_items": [
+    {
+      "id": "fpls-scope-plant-biology",
+      "text": "The journal seeks original and significant contributions that advance understanding of fundamental processes in plant biology and its applications.",
+      "source_url": "https://www.frontiersin.org/journals/plant-science/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "6806c6e364dcc52cfed69e41ff729cb0dfc9e683c276ed9aaf213150a26c8744",
+      "author_confirmed": false
+    },
+    {
+      "id": "fpls-scope-exclusion",
+      "text": "Non-plant-related microbiology, human or animal genetics, and medical or pharmacological research are outside the journal scope.",
+      "source_url": "https://www.frontiersin.org/journals/plant-science/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "6806c6e364dcc52cfed69e41ff729cb0dfc9e683c276ed9aaf213150a26c8744",
+      "author_confirmed": false
+    }
+  ],
+  "manuscript_types": [
+    "Original Research",
+    "Methods",
+    "Review",
+    "Systematic Review"
+  ],
+  "requirements": [
+    {
+      "id": "fpls-req-biological-replicates",
+      "category": "content",
+      "text": "Quantitative plant-science analyses must use at least three biological replicates to support assessment of significance.",
+      "source_url": "https://www.frontiersin.org/journals/plant-science/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "6806c6e364dcc52cfed69e41ff729cb0dfc9e683c276ed9aaf213150a26c8744",
+      "author_confirmed": false
+    },
+    {
+      "id": "frontiers-req-abstract-one-paragraph",
+      "category": "content",
+      "text": "The abstract should be a single paragraph and should not cite references, figures, or tables.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/for-authors/author-guidelines",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "2d8d0ab56b9e3ac668ddd7160a952e704298b7bd173f867dbe4c2d45dd03f0b4",
+      "author_confirmed": false
+    }
+  ]
+}
