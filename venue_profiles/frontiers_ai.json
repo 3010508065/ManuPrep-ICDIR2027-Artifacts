@@ -1,0 +1,59 @@
+{
+  "schema_version": "target-context-v1",
+  "venue_id": "frontiers-artificial-intelligence",
+  "venue_name": "Frontiers in Artificial Intelligence",
+  "scope_items": [
+    {
+      "id": "frai-scope-ai",
+      "text": "The journal covers core and applied artificial intelligence, including computational linguistics and natural language processing, machine learning, pattern recognition, logic and reasoning, and practical AI applications.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "8039529e3c183a6d4c3b5ef4410577bf5973c8e67f85c266327c3388d2f7a4a1",
+      "author_confirmed": false
+    },
+    {
+      "id": "frai-scope-exclusion",
+      "text": "Work that does not directly advance the understanding, development, or application of artificial intelligence, including use of machine learning only for analysis in a non-AI field, is outside the journal scope.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "8039529e3c183a6d4c3b5ef4410577bf5973c8e67f85c266327c3388d2f7a4a1",
+      "author_confirmed": false
+    }
+  ],
+  "manuscript_types": [
+    "Original Research",
+    "Methods",
+    "Technology and Code",
+    "Review",
+    "Systematic Review"
+  ],
+  "requirements": [
+    {
+      "id": "frai-req-specialty-section",
+      "category": "statement",
+      "text": "A manuscript must be submitted directly to one of the journal's specialty sections.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/about",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "8039529e3c183a6d4c3b5ef4410577bf5973c8e67f85c266327c3388d2f7a4a1",
+      "author_confirmed": false
+    },
+    {
+      "id": "frontiers-req-abstract-one-paragraph",
+      "category": "content",
+      "text": "The abstract should be a single paragraph and should not cite references, figures, or tables.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/for-authors/author-guidelines",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "2d8d0ab56b9e3ac668ddd7160a952e704298b7bd173f867dbe4c2d45dd03f0b4",
+      "author_confirmed": false
+    },
+    {
+      "id": "frontiers-req-page-line-numbers",
+      "category": "format",
+      "text": "The manuscript should be single-spaced and contain page and line numbers for review.",
+      "source_url": "https://www.frontiersin.org/journals/artificial-intelligence/for-authors/author-guidelines",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "2d8d0ab56b9e3ac668ddd7160a952e704298b7bd173f867dbe4c2d45dd03f0b4",
+      "author_confirmed": false
+    }
+  ]
+}
