@@ -1,0 +1,64 @@
+{
+  "schema_version": "target-context-v1",
+  "venue_id": "icml-2026-main",
+  "venue_name": "ICML 2026 Main Conference",
+  "scope_items": [
+    {
+      "id": "icml-scope-ml",
+      "text": "ICML invites original and rigorous research of significant interest to the machine learning community.",
+      "source_url": "https://icml.cc/Conferences/2026/CallForPapers",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "3a771ba0805a527358fd156d368a49dc623d723bb1fea8f30341de74f5ae2141",
+      "author_confirmed": false
+    },
+    {
+      "id": "icml-scope-topics",
+      "text": "Topics include general machine learning, deep learning, evaluation, machine learning theory and systems, optimization, probabilistic methods, reinforcement learning, trustworthy machine learning, and application-driven machine learning.",
+      "source_url": "https://icml.cc/Conferences/2026/CallForPapers",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "3a771ba0805a527358fd156d368a49dc623d723bb1fea8f30341de74f5ae2141",
+      "author_confirmed": false
+    }
+  ],
+  "manuscript_types": [
+    "Main Track Paper"
+  ],
+  "requirements": [
+    {
+      "id": "icml-req-main-page-limit",
+      "category": "format",
+      "text": "The submitted paper may contain up to eight pages in the main body, followed by references and appendices.",
+      "source_url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "4a13f526c8d1548eed45e8314d4e8c6f6ef39910970148c8413e98fb94c17397",
+      "author_confirmed": false
+    },
+    {
+      "id": "icml-req-single-pdf",
+      "category": "file",
+      "text": "The main paper, references, and appendices must be submitted together as a single PDF file.",
+      "source_url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "4a13f526c8d1548eed45e8314d4e8c6f6ef39910970148c8413e98fb94c17397",
+      "author_confirmed": false
+    },
+    {
+      "id": "icml-req-latex-format",
+      "category": "format",
+      "text": "Submissions must use the required ICML LaTeX format; the author instructions do not support other typesetting software.",
+      "source_url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "4a13f526c8d1548eed45e8314d4e8c6f6ef39910970148c8413e98fb94c17397",
+      "author_confirmed": false
+    },
+    {
+      "id": "icml-req-anonymity",
+      "category": "anonymity",
+      "text": "All review submissions must be anonymized and must not explicitly or implicitly reveal author identities.",
+      "source_url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+      "retrieved_at": "2026-09-14",
+      "source_sha256": "4a13f526c8d1548eed45e8314d4e8c6f6ef39910970148c8413e98fb94c17397",
+      "author_confirmed": false
+    }
+  ]
+}
